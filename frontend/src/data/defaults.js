@@ -1,0 +1,66 @@
+export const SHOP_CONFIG = {
+  name: "Kutty&Sons",
+  heritage: "AC Sales & Service • Trusted Since Late 1990s",
+  address: "41/19 Ponnusamy Vathiyar Street, Kodambakkam, Chennai - 600024",
+  phone: "9876543210",
+};
+
+export const DEFAULT_SERVICES = [
+  { code: "AC-GEN-01", name: "General Service (Split / Window)", price: 500 },
+  { code: "AC-JET-02", name: "Jet Pump / Foam Wash Service", price: 700 },
+  { code: "AC-GAS-03", name: "Refrigerant Gas Refill (Full)", price: 2500 },
+  { code: "AC-GAS-04", name: "Refrigerant Gas Top-Up", price: 1200 },
+  { code: "AC-INS-05", name: "New AC Installation", price: 1500 },
+  { code: "AC-UNI-06", name: "AC Uninstallation", price: 600 },
+  { code: "AC-REP-07", name: "Inspection / Fault Diagnosis", price: 300 },
+  { code: "AC-PCB-08", name: "PCB Repair / Replacement", price: 1800 },
+  { code: "AC-AMC-09", name: "Annual Maintenance Contract (AMC)", price: 2000 },
+];
+
+export const SAMPLE_BILLS = [
+  {
+    billNumber: "BILL-001",
+    date: "2026-12-08",
+    customerName: "Suresh Nair",
+    customerPhone: "9845012345",
+    customerAddress: "14, MG Road, Indiranagar",
+    acBrand: "Daikin",
+    acTonnage: "1.5 Ton Split",
+    acSerial: "DK-88412",
+    items: [
+      { type: "service", code: "AC-JET-02", description: "Jet Pump / Foam Wash Service", qty: 2, rate: 700 },
+      { type: "custom", code: "", description: "Drain pipe replacement (3 ft)", qty: 1, rate: 250 },
+    ],
+    subtotal: 1650,
+    discountType: "flat",
+    discountValue: 150,
+    discountAmount: 150,
+    discountNote: "Regular Customer",
+    grandTotal: 1500,
+    paymentMode: "UPI",
+    paymentStatus: "Paid",
+    remarks: "Next service due in 4 months.",
+  },
+  {
+    billNumber: "BILL-002",
+    date: "2026-12-09",
+    customerName: "Anitha Sharma",
+    customerPhone: "9900112233",
+    customerAddress: "22, 4th Cross, Jayanagar",
+    acBrand: "Voltas",
+    acTonnage: "1.0 Ton Window",
+    acSerial: "",
+    items: [
+      { type: "service", code: "AC-GAS-04", description: "Refrigerant Gas Top-Up", qty: 1, rate: 1200 },
+    ],
+    subtotal: 1200,
+    discountType: "flat",
+    discountValue: 0,
+    discountAmount: 0,
+    discountNote: "",
+    grandTotal: 1200,
+    paymentMode: "Cash",
+    paymentStatus: "Paid",
+    remarks: "Checked for leaks; pressure normal.",
+  },
+];
